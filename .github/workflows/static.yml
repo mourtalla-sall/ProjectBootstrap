@@ -4,6 +4,7 @@ on:
   pull_request:
   push:
     branches:
+  
 
   google-chat-action:
     name: Google Chat GitHub Action
